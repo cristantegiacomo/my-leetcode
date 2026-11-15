@@ -2,7 +2,6 @@ class Solution:
     def minimumSumSubarray(self, nums: List[int], l: int, r: int) -> int:
         minn = float('inf')
         cur_sum = 0
-        found = False
 
         for i in range(l-1):
             cur_sum += nums[i]
@@ -15,7 +14,6 @@ class Solution:
             somma = cur_sum 
             while end < len(nums):
                 if somma > 0:
-                    found = True
                     minn = min(minn, somma)
 
                 somma -= nums[start]
@@ -23,4 +21,4 @@ class Solution:
                 if end < len(nums):
                     somma += nums[end]
         
-        return minn if found else -1
+        return -1 if minn == float('inf') else minn
