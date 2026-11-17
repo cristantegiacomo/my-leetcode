@@ -3,7 +3,7 @@ class Solution:
         counts = Counter(arr)
         maxx = -1
 
-        for n, freq in counts.items():
-            if freq == n:
+        for n in counts:
+            if counts[n] == n:
                 maxx = max(maxx, n)
         return maxx
