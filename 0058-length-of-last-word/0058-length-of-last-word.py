@@ -1,14 +1,14 @@
 class Solution:
     def lengthOfLastWord(self, s: str) -> int:
-        cnt = last_cnt = 0
-        for i in range(len(s)):
-            if s[i] == " ":
-                if cnt > 0:
-                    last_cnt = cnt
-                cnt = 0
-            else:
-                cnt += 1
-                if i == len(s)-1:
-                    last_cnt = cnt
-        
-        return last_cnt
+        # alternativa partendo dal fondo:
+        i = len(s) - 1
+        cnt = 0
+
+        while i >= 0 and s[i] == " ":
+            i -= 1
+
+        while i >= 0 and s[i] != " ":
+            cnt += 1
+            i -= 1
+
+        return cnt
