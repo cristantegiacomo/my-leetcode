@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/cristantegiacomo/my-leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/cristantegiacomo/my-leetcode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/cristantegiacomo/my-leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0202-happy-number](https://github.com/cristantegiacomo/my-leetcode/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/cristantegiacomo/my-leetcode/tree/master/0268-missing-number) |
 | [0380-insert-delete-getrandom-o1](https://github.com/cristantegiacomo/my-leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0836-rectangle-overlap](https://github.com/cristantegiacomo/my-leetcode/tree/master/0836-rectangle-overlap) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0138-copy-list-with-random-pointer](https://github.com/cristantegiacomo/my-leetcode/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/cristantegiacomo/my-leetcode/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/cristantegiacomo/my-leetcode/tree/master/0146-lru-cache) |
+| [0202-happy-number](https://github.com/cristantegiacomo/my-leetcode/tree/master/0202-happy-number) |
 | [0208-implement-trie-prefix-tree](https://github.com/cristantegiacomo/my-leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [0217-contains-duplicate](https://github.com/cristantegiacomo/my-leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/cristantegiacomo/my-leetcode/tree/master/0219-contains-duplicate-ii) |
@@ -288,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/cristantegiacomo/my-leetcode/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/cristantegiacomo/my-leetcode/tree/master/0143-reorder-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/cristantegiacomo/my-leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/cristantegiacomo/my-leetcode/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/cristantegiacomo/my-leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0392-is-subsequence](https://github.com/cristantegiacomo/my-leetcode/tree/master/0392-is-subsequence) |
 | [0567-permutation-in-string](https://github.com/cristantegiacomo/my-leetcode/tree/master/0567-permutation-in-string) |
@@ -382,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/cristantegiacomo/my-leetcode/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/cristantegiacomo/my-leetcode/tree/master/0287-find-the-duplicate-number) |
 ## Doubly-Linked List
 |  |
