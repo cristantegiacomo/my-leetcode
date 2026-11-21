@@ -8,7 +8,7 @@ class Solution:
             if i < n-1 and rain[i] == 1 and rain[i+1] == 1 and alice <= bob:
                 answer[i] = "Alice"
                 alice += 1
-            elif (i == n-1 and rain[i] == 1) or rain[i] == 1:
+            elif rain[i] == 1:
                 answer[i] = "Bob"
                 bob += 1
             else:
