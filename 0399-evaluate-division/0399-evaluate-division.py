@@ -6,14 +6,13 @@ class Solution:
             x, y = eq
             mp[x].append((y, values[i]))
             mp[y].append((x, 1 / values[i]))
-        #for n in mp: mp[n].append((n, 1.0))
 
 
         for i, qr in enumerate(queries):
             numq, denq = qr
 
             q = deque([(numq, 1.0)]) # (num, weight)
-            visit = set()
+            visit = set([numq])
 
             if numq not in mp or denq not in mp:
                 continue
@@ -22,6 +21,7 @@ class Solution:
                 n, w = q.popleft()
                 if n == denq:
                     res[i] = w
+                    break
                 for num, weight in mp[n]:
                     if num not in visit:
                         visit.add(num)
