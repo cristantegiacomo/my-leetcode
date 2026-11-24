@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/cristantegiacomo/my-leetcode/tree/master/0202-happy-number) |
 | [0224-basic-calculator](https://github.com/cristantegiacomo/my-leetcode/tree/master/0224-basic-calculator) |
 | [0268-missing-number](https://github.com/cristantegiacomo/my-leetcode/tree/master/0268-missing-number) |
+| [0279-perfect-squares](https://github.com/cristantegiacomo/my-leetcode/tree/master/0279-perfect-squares) |
 | [0380-insert-delete-getrandom-o1](https://github.com/cristantegiacomo/my-leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0836-rectangle-overlap](https://github.com/cristantegiacomo/my-leetcode/tree/master/0836-rectangle-overlap) |
 | [0973-k-closest-points-to-origin](https://github.com/cristantegiacomo/my-leetcode/tree/master/0973-k-closest-points-to-origin) |
@@ -392,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/cristantegiacomo/my-leetcode/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/cristantegiacomo/my-leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/cristantegiacomo/my-leetcode/tree/master/0213-house-robber-ii) |
+| [0279-perfect-squares](https://github.com/cristantegiacomo/my-leetcode/tree/master/0279-perfect-squares) |
 | [0392-is-subsequence](https://github.com/cristantegiacomo/my-leetcode/tree/master/0392-is-subsequence) |
 | [0647-palindromic-substrings](https://github.com/cristantegiacomo/my-leetcode/tree/master/0647-palindromic-substrings) |
 | [0746-min-cost-climbing-stairs](https://github.com/cristantegiacomo/my-leetcode/tree/master/0746-min-cost-climbing-stairs) |
@@ -511,6 +513,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/cristantegiacomo/my-leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/cristantegiacomo/my-leetcode/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/cristantegiacomo/my-leetcode/tree/master/0226-invert-binary-tree) |
+| [0279-perfect-squares](https://github.com/cristantegiacomo/my-leetcode/tree/master/0279-perfect-squares) |
 | [0399-evaluate-division](https://github.com/cristantegiacomo/my-leetcode/tree/master/0399-evaluate-division) |
 | [0417-pacific-atlantic-water-flow](https://github.com/cristantegiacomo/my-leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0463-island-perimeter](https://github.com/cristantegiacomo/my-leetcode/tree/master/0463-island-perimeter) |
@@ -673,4 +676,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/cristantegiacomo/my-leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/cristantegiacomo/my-leetcode/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/cristantegiacomo/my-leetcode/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
