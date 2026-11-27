@@ -668,6 +668,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0399-evaluate-division](https://github.com/cristantegiacomo/my-leetcode/tree/master/0399-evaluate-division) |
 | [0684-redundant-connection](https://github.com/cristantegiacomo/my-leetcode/tree/master/0684-redundant-connection) |
 | [0997-find-the-town-judge](https://github.com/cristantegiacomo/my-leetcode/tree/master/0997-find-the-town-judge) |
+| [1791-find-center-of-star-graph](https://github.com/cristantegiacomo/my-leetcode/tree/master/1791-find-center-of-star-graph) |
 ## Z Algorithm
 |  |
 | ------- |
