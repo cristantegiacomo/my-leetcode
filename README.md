@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/cristantegiacomo/my-leetcode/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/cristantegiacomo/my-leetcode/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/cristantegiacomo/my-leetcode/tree/master/0746-min-cost-climbing-stairs) |
+| [0752-open-the-lock](https://github.com/cristantegiacomo/my-leetcode/tree/master/0752-open-the-lock) |
 | [0821-shortest-distance-to-a-character](https://github.com/cristantegiacomo/my-leetcode/tree/master/0821-shortest-distance-to-a-character) |
 | [0853-car-fleet](https://github.com/cristantegiacomo/my-leetcode/tree/master/0853-car-fleet) |
 | [0860-lemonade-change](https://github.com/cristantegiacomo/my-leetcode/tree/master/0860-lemonade-change) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/cristantegiacomo/my-leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/cristantegiacomo/my-leetcode/tree/master/0567-permutation-in-string) |
 | [0621-task-scheduler](https://github.com/cristantegiacomo/my-leetcode/tree/master/0621-task-scheduler) |
+| [0752-open-the-lock](https://github.com/cristantegiacomo/my-leetcode/tree/master/0752-open-the-lock) |
 | [0981-time-based-key-value-store](https://github.com/cristantegiacomo/my-leetcode/tree/master/0981-time-based-key-value-store) |
 | [0997-find-the-town-judge](https://github.com/cristantegiacomo/my-leetcode/tree/master/0997-find-the-town-judge) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/cristantegiacomo/my-leetcode/tree/master/1394-find-lucky-integer-in-an-array) |
@@ -234,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/cristantegiacomo/my-leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/cristantegiacomo/my-leetcode/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/cristantegiacomo/my-leetcode/tree/master/0647-palindromic-substrings) |
+| [0752-open-the-lock](https://github.com/cristantegiacomo/my-leetcode/tree/master/0752-open-the-lock) |
 | [0821-shortest-distance-to-a-character](https://github.com/cristantegiacomo/my-leetcode/tree/master/0821-shortest-distance-to-a-character) |
 | [0981-time-based-key-value-store](https://github.com/cristantegiacomo/my-leetcode/tree/master/0981-time-based-key-value-store) |
 | [1598-crawler-log-folder](https://github.com/cristantegiacomo/my-leetcode/tree/master/1598-crawler-log-folder) |
@@ -546,6 +549,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/cristantegiacomo/my-leetcode/tree/master/0463-island-perimeter) |
 | [0684-redundant-connection](https://github.com/cristantegiacomo/my-leetcode/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/cristantegiacomo/my-leetcode/tree/master/0695-max-area-of-island) |
+| [0752-open-the-lock](https://github.com/cristantegiacomo/my-leetcode/tree/master/0752-open-the-lock) |
 | [0909-snakes-and-ladders](https://github.com/cristantegiacomo/my-leetcode/tree/master/0909-snakes-and-ladders) |
 | [0994-rotting-oranges](https://github.com/cristantegiacomo/my-leetcode/tree/master/0994-rotting-oranges) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/cristantegiacomo/my-leetcode/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -730,4 +734,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/cristantegiacomo/my-leetcode/tree/master/0918-maximum-sum-circular-subarray) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0752-open-the-lock](https://github.com/cristantegiacomo/my-leetcode/tree/master/0752-open-the-lock) |
 <!---LeetCode Topics End-->
