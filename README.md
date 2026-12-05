@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0377-combination-sum-iv](https://github.com/cristantegiacomo/my-leetcode/tree/master/0377-combination-sum-iv) |
 | [0380-insert-delete-getrandom-o1](https://github.com/cristantegiacomo/my-leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0399-evaluate-division](https://github.com/cristantegiacomo/my-leetcode/tree/master/0399-evaluate-division) |
+| [0416-partition-equal-subset-sum](https://github.com/cristantegiacomo/my-leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/cristantegiacomo/my-leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0463-island-perimeter](https://github.com/cristantegiacomo/my-leetcode/tree/master/0463-island-perimeter) |
 | [0485-max-consecutive-ones](https://github.com/cristantegiacomo/my-leetcode/tree/master/0485-max-consecutive-ones) |
@@ -442,6 +443,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/cristantegiacomo/my-leetcode/tree/master/0322-coin-change) |
 | [0377-combination-sum-iv](https://github.com/cristantegiacomo/my-leetcode/tree/master/0377-combination-sum-iv) |
 | [0392-is-subsequence](https://github.com/cristantegiacomo/my-leetcode/tree/master/0392-is-subsequence) |
+| [0416-partition-equal-subset-sum](https://github.com/cristantegiacomo/my-leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0647-palindromic-substrings](https://github.com/cristantegiacomo/my-leetcode/tree/master/0647-palindromic-substrings) |
 | [0746-min-cost-climbing-stairs](https://github.com/cristantegiacomo/my-leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0918-maximum-sum-circular-subarray](https://github.com/cristantegiacomo/my-leetcode/tree/master/0918-maximum-sum-circular-subarray) |
@@ -748,6 +750,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0279-perfect-squares](https://github.com/cristantegiacomo/my-leetcode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/cristantegiacomo/my-leetcode/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/cristantegiacomo/my-leetcode/tree/master/0416-partition-equal-subset-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -781,4 +784,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0729-my-calendar-i](https://github.com/cristantegiacomo/my-leetcode/tree/master/0729-my-calendar-i) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/cristantegiacomo/my-leetcode/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
