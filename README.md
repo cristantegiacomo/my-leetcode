@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0417-pacific-atlantic-water-flow](https://github.com/cristantegiacomo/my-leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0463-island-perimeter](https://github.com/cristantegiacomo/my-leetcode/tree/master/0463-island-perimeter) |
 | [0485-max-consecutive-ones](https://github.com/cristantegiacomo/my-leetcode/tree/master/0485-max-consecutive-ones) |
+| [0494-target-sum](https://github.com/cristantegiacomo/my-leetcode/tree/master/0494-target-sum) |
 | [0502-ipo](https://github.com/cristantegiacomo/my-leetcode/tree/master/0502-ipo) |
 | [0518-coin-change-ii](https://github.com/cristantegiacomo/my-leetcode/tree/master/0518-coin-change-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/cristantegiacomo/my-leetcode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -450,6 +451,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0377-combination-sum-iv](https://github.com/cristantegiacomo/my-leetcode/tree/master/0377-combination-sum-iv) |
 | [0392-is-subsequence](https://github.com/cristantegiacomo/my-leetcode/tree/master/0392-is-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/cristantegiacomo/my-leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/cristantegiacomo/my-leetcode/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/cristantegiacomo/my-leetcode/tree/master/0518-coin-change-ii) |
 | [0647-palindromic-substrings](https://github.com/cristantegiacomo/my-leetcode/tree/master/0647-palindromic-substrings) |
 | [0746-min-cost-climbing-stairs](https://github.com/cristantegiacomo/my-leetcode/tree/master/0746-min-cost-climbing-stairs) |
@@ -671,6 +673,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/cristantegiacomo/my-leetcode/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/cristantegiacomo/my-leetcode/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/cristantegiacomo/my-leetcode/tree/master/0131-palindrome-partitioning) |
+| [0494-target-sum](https://github.com/cristantegiacomo/my-leetcode/tree/master/0494-target-sum) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -767,6 +770,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/cristantegiacomo/my-leetcode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/cristantegiacomo/my-leetcode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/cristantegiacomo/my-leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/cristantegiacomo/my-leetcode/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/cristantegiacomo/my-leetcode/tree/master/0518-coin-change-ii) |
 | [1049-last-stone-weight-ii](https://github.com/cristantegiacomo/my-leetcode/tree/master/1049-last-stone-weight-ii) |
 ## Complete Knapsack
@@ -807,5 +811,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/cristantegiacomo/my-leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/cristantegiacomo/my-leetcode/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/cristantegiacomo/my-leetcode/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
