@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/cristantegiacomo/my-leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/cristantegiacomo/my-leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0463-island-perimeter](https://github.com/cristantegiacomo/my-leetcode/tree/master/0463-island-perimeter) |
+| [0474-ones-and-zeroes](https://github.com/cristantegiacomo/my-leetcode/tree/master/0474-ones-and-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/cristantegiacomo/my-leetcode/tree/master/0485-max-consecutive-ones) |
 | [0494-target-sum](https://github.com/cristantegiacomo/my-leetcode/tree/master/0494-target-sum) |
 | [0502-ipo](https://github.com/cristantegiacomo/my-leetcode/tree/master/0502-ipo) |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0399-evaluate-division](https://github.com/cristantegiacomo/my-leetcode/tree/master/0399-evaluate-division) |
 | [0409-longest-palindrome](https://github.com/cristantegiacomo/my-leetcode/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/cristantegiacomo/my-leetcode/tree/master/0424-longest-repeating-character-replacement) |
+| [0474-ones-and-zeroes](https://github.com/cristantegiacomo/my-leetcode/tree/master/0474-ones-and-zeroes) |
 | [0567-permutation-in-string](https://github.com/cristantegiacomo/my-leetcode/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/cristantegiacomo/my-leetcode/tree/master/0647-palindromic-substrings) |
 | [0752-open-the-lock](https://github.com/cristantegiacomo/my-leetcode/tree/master/0752-open-the-lock) |
@@ -451,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0377-combination-sum-iv](https://github.com/cristantegiacomo/my-leetcode/tree/master/0377-combination-sum-iv) |
 | [0392-is-subsequence](https://github.com/cristantegiacomo/my-leetcode/tree/master/0392-is-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/cristantegiacomo/my-leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/cristantegiacomo/my-leetcode/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/cristantegiacomo/my-leetcode/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/cristantegiacomo/my-leetcode/tree/master/0518-coin-change-ii) |
 | [0647-palindromic-substrings](https://github.com/cristantegiacomo/my-leetcode/tree/master/0647-palindromic-substrings) |
@@ -771,6 +774,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/cristantegiacomo/my-leetcode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/cristantegiacomo/my-leetcode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/cristantegiacomo/my-leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/cristantegiacomo/my-leetcode/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/cristantegiacomo/my-leetcode/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/cristantegiacomo/my-leetcode/tree/master/0518-coin-change-ii) |
 | [1049-last-stone-weight-ii](https://github.com/cristantegiacomo/my-leetcode/tree/master/1049-last-stone-weight-ii) |
@@ -812,6 +816,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/cristantegiacomo/my-leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/cristantegiacomo/my-leetcode/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/cristantegiacomo/my-leetcode/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/cristantegiacomo/my-leetcode/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
