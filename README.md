@@ -262,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0752-open-the-lock](https://github.com/cristantegiacomo/my-leetcode/tree/master/0752-open-the-lock) |
 | [0821-shortest-distance-to-a-character](https://github.com/cristantegiacomo/my-leetcode/tree/master/0821-shortest-distance-to-a-character) |
 | [0981-time-based-key-value-store](https://github.com/cristantegiacomo/my-leetcode/tree/master/0981-time-based-key-value-store) |
+| [1143-longest-common-subsequence](https://github.com/cristantegiacomo/my-leetcode/tree/master/1143-longest-common-subsequence) |
 | [1598-crawler-log-folder](https://github.com/cristantegiacomo/my-leetcode/tree/master/1598-crawler-log-folder) |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/cristantegiacomo/my-leetcode/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/cristantegiacomo/my-leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -474,6 +475,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0983-minimum-cost-for-tickets](https://github.com/cristantegiacomo/my-leetcode/tree/master/0983-minimum-cost-for-tickets) |
 | [1049-last-stone-weight-ii](https://github.com/cristantegiacomo/my-leetcode/tree/master/1049-last-stone-weight-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/cristantegiacomo/my-leetcode/tree/master/1137-n-th-tribonacci-number) |
+| [1143-longest-common-subsequence](https://github.com/cristantegiacomo/my-leetcode/tree/master/1143-longest-common-subsequence) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/cristantegiacomo/my-leetcode/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [2140-solving-questions-with-brainpower](https://github.com/cristantegiacomo/my-leetcode/tree/master/2140-solving-questions-with-brainpower) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/cristantegiacomo/my-leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -832,4 +834,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0474-ones-and-zeroes](https://github.com/cristantegiacomo/my-leetcode/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/cristantegiacomo/my-leetcode/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/cristantegiacomo/my-leetcode/tree/master/1049-last-stone-weight-ii) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/cristantegiacomo/my-leetcode/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
