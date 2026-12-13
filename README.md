@@ -265,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1143-longest-common-subsequence](https://github.com/cristantegiacomo/my-leetcode/tree/master/1143-longest-common-subsequence) |
 | [1598-crawler-log-folder](https://github.com/cristantegiacomo/my-leetcode/tree/master/1598-crawler-log-folder) |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/cristantegiacomo/my-leetcode/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/cristantegiacomo/my-leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/cristantegiacomo/my-leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2864-maximum-odd-binary-number](https://github.com/cristantegiacomo/my-leetcode/tree/master/2864-maximum-odd-binary-number) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/cristantegiacomo/my-leetcode/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
