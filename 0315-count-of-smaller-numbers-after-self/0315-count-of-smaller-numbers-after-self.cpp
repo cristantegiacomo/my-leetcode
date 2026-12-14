@@ -1,8 +1,14 @@
 struct SegmentTree {
-    int n = 20001;  // meglio perche 2e4 è un double
-    vector<int> seg = vector<int> (4 * n);   // non va bene dentro una struct scrivere cosi: vector<int> seg(4 * n);
+    int n;
+    vector<int> seg;   // non va bene dentro una struct scrivere cosi: vector<int> seg(4 * n);
 
-    void update(int ind, int low, int high, int idx) {  // idx = nums[i] val = 1
+    SegmentTree(int id) {
+        n = id;
+        seg.resize(4 * n);
+    }
+
+    void update(int idx) { update(0, 0, n - 1, idx); }
+    void update(int ind, int low, int high, int idx) {  // idx = nums[i]
         if (low == high) {
             seg[ind]++;
             return;
@@ -13,6 +19,7 @@ struct SegmentTree {
         seg[ind] = seg[ind * 2 + 1] + seg[ind * 2 + 2];
     }
 
+    int query(int l, int r) { return query(0, 0, n - 1, l, r); }
     int query(int ind, int low, int high, int l, int r) {   // l = 0, r = nums[i]-1
         if (l > high || r < low) return 0;
         if (low >= l && high <= r) return seg[ind];
@@ -25,22 +32,28 @@ struct SegmentTree {
 };
 
 
-
 class Solution {
 public:
     vector<int> countSmaller(vector<int>& nums)
     {
-        // non serve index compression perché 2 * 10 ^4 non entra in MLE
+        // Index Compression
+        vector<int> ordinato = nums;
+        sort(ordinato.begin(), ordinato.end());
+        int id = 0;
+        unordered_map<int,int>  id_map;
+        for (auto x : ordinato)
+            if (!id_map.contains(x))
+                id_map[x] = id++;
+
+        SegmentTree seg_tree(id);
 
         int n = ssize(nums);
-        SegmentTree seg_tree; // non scrivere seg_tree(), usa () solo se il costruttore ha almeno un parametro
-
         vector<int> res(n);
         for (int i = n - 1; i >= 0; i--) 
         {
-            int v = nums[i] + 10000;
-            res[i] = seg_tree.query(0, 0, 20000, /*l=*/0, /*r=*/v - 1);
-            seg_tree.update(0, 0, 20000, v);
+            int v = id_map[nums[i]];
+            res[i] = seg_tree.query(0, v - 1);
+            seg_tree.update(v);
         }
         return res;
     }
